@@ -34,3 +34,6 @@ these buttons envelope a set of dark grey buttons of numbers 0-9 and a decimal p
 This is your calculator app
 
 ## Making a calculation of a purchase
+1. Launch your calculator app.
+2. Input the figures you wish to calculate by pressing the keypad. In this case since you will be calculating the cost of coffee and a sandwich, the figures you will input will be the price of each. The resulting equation should appear in this format: Price of coffee + Price of sandwich. Press the = sign on the keypad to process. The result on your screen is the final sum.
+
